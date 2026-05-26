@@ -1,0 +1,8 @@
+tensorflow>=2.9
+keras-tuner
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
+ipython
